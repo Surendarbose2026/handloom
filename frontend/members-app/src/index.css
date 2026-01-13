@@ -1,0 +1,59 @@
+/* ERP TABLE */
+.erp-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.erp-table th {
+  background: #2f2f2f;
+  color: white;
+  padding: 8px;
+  border: 1px solid #555;
+}
+
+.erp-table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+}
+
+/* PAGE BOX */
+.content-box {
+  background: white;
+  border: 2px solid #333;
+  padding: 20px;
+  margin: 20px;
+}
+
+/* BUTTONS */
+button {
+  padding: 4px 8px;
+  margin-right: 5px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #4b3cff;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+.modal-box {
+  background: white;
+  width: 500px;
+  margin: 8% auto;
+  padding: 20px;
+}
+
+.modal-actions {
+  margin-top: 10px;
+}

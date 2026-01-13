@@ -1,0 +1,133 @@
+.modal-box.large {
+  width: 700px;
+}
+
+.modal-title {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+.form-section h4 {
+  margin-bottom: 10px;
+  color: #1f2937;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  display: block;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+button.primary {
+  background: #2563eb;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+button.secondary {
+  background: #6b7280;
+  color: white;
+  padding: 8px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* MODAL BACKDROP */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* MODAL BOX */
+.modal-box.large {
+  background: white;
+  width: 750px;
+  max-height: 90vh;              /* 👈 LIMIT HEIGHT */
+  overflow-y: auto;              /* 👈 ENABLE SCROLL */
+  padding: 20px;
+  border-radius: 6px;
+}
+
+/* KEEP TITLE STICKY (OPTIONAL BUT NICE) */
+.modal-title {
+  position: sticky;
+  top: 0;
+  background: white;
+  padding-bottom: 10px;
+  z-index: 10;
+}
+
+/* ACTION BUTTONS ALWAYS VISIBLE */
+.modal-actions {
+  position: sticky;
+  bottom: 0;
+  background: white;
+  padding-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  border-top: 1px solid #ddd;
+}
+.tab-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tab-bar button {
+  padding: 6px 14px;
+  border: 1px solid #ccc;
+  background: #f3f4f6;
+  cursor: pointer;
+}
+
+.tab-bar button.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
